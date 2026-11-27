@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Radar — Black Friday Deal Finder 2026</title>
+<meta name="description" content="26 real Black Friday deals, checked 27 Nov 2026, each with store, sale price, usual price and an honest is-it-really-a-deal verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <div>
+        <h1>Friday Radar</h1>
+        <p class="tagline">Black Friday Deal Finder · 27 Nov 2026</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>26</strong><span>verified deals</span></div>
+      <div class="stat"><strong>−36%</strong><span>average discount</span></div>
+      <div class="stat"><strong>$4,755</strong><span>total savings</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h2>Real deals, checked today — not red stickers</h2>
+    <p>Every price below was read from the store or a deals source that names the store on <strong id="checked-on">27 Nov 2026</strong>. Each deal carries an honest verdict: <span class="verdict verdict-new-low">NEW LOW</span> for an all-time low, <span class="verdict verdict-strong">STRONG DEAL</span> for a deep cut, <span class="verdict verdict-good">GOOD DEAL</span> for a solid saving, and <span class="verdict verdict-routine">ROUTINE SALE</span> for a discount this product sees often. Prices can change — confirm at the store before you buy.</p>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label class="search-box">
+        <span class="sr-only">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off">
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="All">All stores</option>
+          <option value="Amazon">Amazon</option>
+          <option value="Best Buy">Best Buy</option>
+          <option value="Costco">Costco</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="40">40% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest saving ($)</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <label class="real-only"><input id="real-only" type="checkbox"> Real deals only</label>
+    </div>
+    <div id="categories" class="chips" role="group" aria-label="Filter by category"></div>
+    <p id="count" class="count" aria-live="polite"></p>
+  </section>
+
+  <section id="detail" class="detail" hidden>
+    <button id="detail-close" class="detail-close" type="button">✕ Close</button>
+    <div id="detail-body"></div>
+  </section>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+
+  <footer class="foot">
+    <h2>How we checked</h2>
+    <p>Each deal was found and its price read on 27 Nov 2026 from the store's own sale page or from a deals roundup that names the store (9to5Mac, 9to5Toys, 9to5Google, Inc., Popular Science, Koupon, Product Bible, BeeBulletin, Top 10 Best). The discount on every card is computed from the sale and usual price shown, so it always adds up. Store links go to the store's own search for the exact product. Friday Radar is an independent finder — it is not affiliated with Amazon, Best Buy, Costco or any brand shown.</p>
+    <p class="foot-note">Friday Radar · Black Friday 2026 · Prices checked 27 Nov 2026 · Cyber Monday ends 30 Nov 2026</p>
+  </footer>
+</main>
+</body>
+</html>
